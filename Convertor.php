@@ -1,6 +1,6 @@
 <?php
 
-$pdf  = './Varolmanın dayanılmaz hafifliği.pdf';
+$pdf  = './Varolmanın dayanılmaz hafifliği.pdf'; // put file path here 
 
 if (!file_exists($pdf)) {
     exit("file not exist!");
